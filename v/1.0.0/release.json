@@ -1,0 +1,89 @@
+{
+  "name": "better-drag",
+  "version": "1.0.0",
+  "revision": "3a83b4722330d94fd7d9d54d7e7fe478898e961d",
+  "dirty": false,
+  "sha256": "e450ee0bdd4485d7fa2dc14521d57f8485f8077e8950fa7e821023030510ca3e",
+  "filename": "better-drag-1.0.0.tgz",
+  "entries": {
+    ".": "entry/src/index",
+    "./core": "core/src/index",
+    "./web": "web/src/index",
+    "./react": "react/src/index",
+    "./gestures": "gestures/src/index",
+    "./gestures/model": "gestures/src/model",
+    "./dnd": "dnd/src/index",
+    "./dnd/model": "dnd/src/model",
+    "./async": "async/src/index",
+    "./devtools": "devtools/src/index",
+    "./full": "entry/src/full",
+    "./react-native": "react-native/src/index"
+  },
+  "sizes": {
+    ".": {
+      "bytes": 22655,
+      "gzip": 9049
+    },
+    "better-drag.min.js": {
+      "bytes": 22747,
+      "gzip": 9085
+    },
+    "./core": {
+      "bytes": 12731,
+      "gzip": 5310
+    },
+    "./web": {
+      "bytes": 21451,
+      "gzip": 8574
+    },
+    "./react": {
+      "bytes": 22123,
+      "gzip": 8843
+    },
+    "./gestures": {
+      "bytes": 16885,
+      "gzip": 6655
+    },
+    "./gestures/model": {
+      "bytes": 11475,
+      "gzip": 4701
+    },
+    "./dnd": {
+      "bytes": 22452,
+      "gzip": 8148
+    },
+    "./dnd/model": {
+      "bytes": 2653,
+      "gzip": 1292
+    },
+    "./async": {
+      "bytes": 2620,
+      "gzip": 1205
+    },
+    "./devtools": {
+      "bytes": 15057,
+      "gzip": 6242
+    },
+    "./full": {
+      "bytes": 68251,
+      "gzip": 24742
+    },
+    "better-drag.full.min.js": {
+      "bytes": 68294,
+      "gzip": 24667
+    },
+    "./react-native": {
+      "bytes": 25743,
+      "gzip": 10074
+    }
+  },
+  "packageBytes": 136703,
+  "measurement": "178593ce402a8ee7ae5aee03d1b792bded50d5c985c755fe3dbd50aa78020e1d",
+  "soak": "848ca3016ea30bc785a47ca000695b3384dfb3734e99c76c95908187dd7ee8a1",
+  "comparisons": {
+    "scale": "a889222ba035ca70a41bb00731097efe469860af88652a7dd568c70121ff084a",
+    "display": "01c8e22f1269122c4f9984702a34fdce77c37396a335e3e83d628649e664154c",
+    "comparison": "8e19b6c2b856fcfa07e48ffdcec464cc6e72116fbb5d23a1963e6b340a6c73f3",
+    "release-cost": "e8973b292b0fa0b06fc79473d852ffd005270b04fab5e1f6d206661ee9168e06"
+  }
+}
