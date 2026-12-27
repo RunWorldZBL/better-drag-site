@@ -1,0 +1,330 @@
+{
+  "mode": "full",
+  "recordedAt": "2026-12-27T12:53:10.058Z",
+  "sourceDigest": "539383af3a6eb12a18636efea5d2f3c608f621bcca42eba7d760b1207f9a2dcd",
+  "environment": {
+    "os": "darwin",
+    "deviceClass": "desktop",
+    "arch": "arm64",
+    "node": "v24.21.0",
+    "headless": true,
+    "viewport": [
+      900,
+      600
+    ]
+  },
+  "simulated": [
+    {
+      "hz": 60,
+      "samples": 120000,
+      "maxErrorPx": 0,
+      "movesPerSecond": 2639526,
+      "rounds": [
+        2625916,
+        2583852,
+        2710831,
+        2639526,
+        2903650
+      ]
+    },
+    {
+      "hz": 120,
+      "samples": 240000,
+      "maxErrorPx": 0,
+      "movesPerSecond": 3165757,
+      "rounds": [
+        3060899,
+        3204032,
+        3190340,
+        3165757,
+        3164818
+      ]
+    }
+  ],
+  "compatibility": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "status": "passed",
+      "mouseErrorPx": 0,
+      "escapeRestore": true,
+      "keyboardStepPx": 10,
+      "emulatedTouchTap": true
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "status": "passed",
+      "mouseErrorPx": 0,
+      "escapeRestore": true,
+      "keyboardStepPx": 10,
+      "emulatedTouchTap": true
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "status": "passed",
+      "mouseErrorPx": 0,
+      "escapeRestore": true,
+      "keyboardStepPx": 10,
+      "emulatedTouchTap": true
+    }
+  ],
+  "chrome": {
+    "version": "159.0.8154.113",
+    "frames": [
+      {
+        "scenario": "blank",
+        "intervals": 120,
+        "hz": 60,
+        "intervalMs": {
+          "median": 16.7,
+          "p95": 16.7,
+          "max": 16.8
+        },
+        "lateIntervals": 0
+      },
+      {
+        "scenario": "native",
+        "intervals": 120,
+        "hz": 60,
+        "intervalMs": {
+          "median": 16.7,
+          "p95": 16.7,
+          "max": 16.8
+        },
+        "lateIntervals": 0
+      },
+      {
+        "scenario": "drag",
+        "intervals": 120,
+        "hz": 60,
+        "intervalMs": {
+          "median": 16.7,
+          "p95": 16.7,
+          "max": 16.8
+        },
+        "lateIntervals": 0
+      }
+    ],
+    "bursts": [
+      {
+        "scenario": "blank",
+        "samples": 10000,
+        "dispatchMs": {
+          "median": 0,
+          "p95": 0,
+          "max": 0.1
+        },
+        "meanMs": 0.00236
+      },
+      {
+        "scenario": "native",
+        "samples": 10000,
+        "dispatchMs": {
+          "median": 0,
+          "p95": 0,
+          "max": 0.1
+        },
+        "meanMs": 0.0019
+      },
+      {
+        "scenario": "drag",
+        "samples": 10000,
+        "dispatchMs": {
+          "median": 0,
+          "p95": 0,
+          "max": 0.4
+        },
+        "meanMs": 0.0049
+      }
+    ],
+    "mouse": [
+      {
+        "scenario": "blank",
+        "count": 1,
+        "steps": 120,
+        "trustedSamples": 120,
+        "mountMs": 0.1,
+        "timeToBubbleMs": {
+          "median": 15.5,
+          "p95": 16.2,
+          "max": 17.1
+        },
+        "captureToBubbleMs": {
+          "median": 0,
+          "p95": 0,
+          "max": 0.1
+        },
+        "errorPx": 0,
+        "additionalRenders": 0,
+        "updates": 0
+      },
+      {
+        "scenario": "native",
+        "count": 1,
+        "steps": 120,
+        "trustedSamples": 120,
+        "mountMs": 0.1,
+        "timeToBubbleMs": {
+          "median": 15.2,
+          "p95": 16,
+          "max": 16.4
+        },
+        "captureToBubbleMs": {
+          "median": 0,
+          "p95": 0.1,
+          "max": 0.2
+        },
+        "errorPx": 0,
+        "additionalRenders": 0,
+        "updates": 0
+      },
+      {
+        "scenario": "drag",
+        "count": 1,
+        "steps": 120,
+        "trustedSamples": 120,
+        "mountMs": 0.2,
+        "timeToBubbleMs": {
+          "median": 15,
+          "p95": 16,
+          "max": 17
+        },
+        "captureToBubbleMs": {
+          "median": 0.1,
+          "p95": 0.2,
+          "max": 0.2
+        },
+        "errorPx": 0,
+        "additionalRenders": 0,
+        "updates": 0
+      },
+      {
+        "scenario": "many",
+        "count": 1000,
+        "steps": 120,
+        "trustedSamples": 120,
+        "mountMs": 13,
+        "timeToBubbleMs": {
+          "median": 15.3,
+          "p95": 16.1,
+          "max": 17.4
+        },
+        "captureToBubbleMs": {
+          "median": 0.1,
+          "p95": 0.1,
+          "max": 0.2
+        },
+        "errorPx": 0,
+        "additionalRenders": 0,
+        "updates": 0
+      }
+    ],
+    "react": {
+      "scenario": "react",
+      "count": 1,
+      "steps": 120,
+      "trustedSamples": 120,
+      "mountMs": 3.5,
+      "timeToBubbleMs": {
+        "median": 15.4,
+        "p95": 16,
+        "max": 16.5
+      },
+      "captureToBubbleMs": {
+        "median": 0.1,
+        "p95": 0.2,
+        "max": 0.3
+      },
+      "errorPx": 0,
+      "additionalRenders": 0,
+      "updates": 120
+    },
+    "memory": {
+      "cycles": 15000,
+      "samples": [
+        {
+          "cycles": 0,
+          "heapBytes": 2089800,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 1500,
+          "heapBytes": 2115384,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 3000,
+          "heapBytes": 2142416,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 4500,
+          "heapBytes": 2143908,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 6000,
+          "heapBytes": 2143960,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 7500,
+          "heapBytes": 2144608,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 9000,
+          "heapBytes": 2144608,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 10500,
+          "heapBytes": 2163916,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 12000,
+          "heapBytes": 2163888,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 13500,
+          "heapBytes": 2164224,
+          "listeners": 17,
+          "nodes": 12
+        },
+        {
+          "cycles": 15000,
+          "heapBytes": 2164536,
+          "listeners": 17,
+          "nodes": 12
+        }
+      ],
+      "heapDeltaBytes": 74736,
+      "listenerDelta": 0,
+      "nodeDelta": 0
+    }
+  },
+  "budgets": {
+    "coreThroughput": true,
+    "position": true,
+    "mouseWork": true,
+    "burstWork": true,
+    "framePacing": true,
+    "heapGrowth": true,
+    "listeners": true,
+    "nodes": true,
+    "react": true
+  }
+}
