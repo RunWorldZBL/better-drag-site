@@ -1,0 +1,1 @@
+import{b as e}from"./index-CuP4jEtY.js";var t=`better-drag@${e.version}`,n={href:`https://www.npmjs.com/package/better-drag/v/${e.version}`,rel:`noreferrer`},r={href:`https://registry.npmjs.org/better-drag/-/${e.filename}`,rel:`noreferrer`};export{t as n,r,n as t};
